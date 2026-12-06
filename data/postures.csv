@@ -1,0 +1,7 @@
+id,nom,k_corps_N_par_m,a_contact_m,b_contact_m,course_corps_max_m,fraction_masse,statut,source
+debout,Reception debout (jambes flechies),6172,0.231,0.1,0.8,1.0,k calibre pour que le pic simule vaille 5.9 BW a 128 cm (PvGRF=0.49*sqrt(DH_cm)+0.37) ; aire des pieds sourcee ; course max = hypothese,PvGRF: Niu et al. 2014 BioMed Res Int https://pmc.ncbi.nlm.nih.gov/articles/PMC4160626/ ; aire des pieds 0.231x0.10 m: Beurienne et al. 2025 https://doi.org/10.46298/mbj.14560 (d apres Mills 2007)
+jambes_raides,Reception jambes raides,13806,0.231,0.1,0.4,1.0,k = 6172 x (335/224)^2 d apres les temps de reception 335 ms vs 224 ms (chute 1.8 m) ; course max = hypothese,Dai et al. 2020 J Hum Kinet 72:15-28 https://doi.org/10.2478/hukin-2019-0123
+roule,Reception roulee,5228,0.15,0.4,1.0,1.0,k = 6172 x (335/364)^2 d apres le temps de 364 ms ; aire de contact (bande epaule-dos) = hypothese,Dai et al. 2020 https://doi.org/10.2478/hukin-2019-0123
+seant,Chute arriere sur le siege (bassin),180500,0.3,0.3,0.10,0.295,k = raideur des fesses 180.5 kN/m (moyenne de 8 sujets) ; fraction de masse deduite de 6027 N a 3.5 m/s sur sol rigide (400 kN/m) ; aire = hypothese,"Sran & Robinovitch, Spine 2008;33(17):1856 https://pubmed.ncbi.nlm.nih.gov/18670338/ ; modele: Sran et al. https://pmc.ncbi.nlm.nih.gov/articles/PMC3438202/"
+plat,Chute a plat (tout le corps),50000,0.4,1.0,0.05,1.0,"HYPOTHESE: aucune donnee trouvee (corps raide, aire anthropometrique approchee)",aucune
+dos,Chute sur le dos,50000,0.35,0.45,0.08,1.0,HYPOTHESE: aucune donnee trouvee (aire du dos approchee),aucune

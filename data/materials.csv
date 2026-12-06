@@ -1,0 +1,18 @@
+id,nom,famille,densite_kg_m3,E_MPa,sigma_plateau_MPa,points_eps_kPa,eps_densification,rho_solide_kg_m3,statut,source
+EVA80,EVA 80,EVA fermee,80,2.7734,0.0905,,0.8821,,mesure (E ; sigma_y ; eps_D),Chen et al. 2023 Polymers 16(1):34 https://doi.org/10.3390/polym16010034 tables 1 et 3
+EVA95,EVA 95,EVA fermee,95,4.2659,0.1493,,0.8600,,mesure (E ; sigma_y ; eps_D),Chen et al. 2023 https://doi.org/10.3390/polym16010034 tables 1 et 3
+EVA106,EVA 106,EVA fermee,106,5.3702,0.1894,,0.8438,,mesure (E ; sigma_y ; eps_D),Chen et al. 2023 https://doi.org/10.3390/polym16010034 tables 1 et 3
+EVA124,EVA 124,EVA fermee,124,5.4784,0.2239,,0.8173,,mesure (E ; sigma_y ; eps_D),Chen et al. 2023 https://doi.org/10.3390/polym16010034 tables 1 et 3
+EVA180,EVA 180,EVA fermee,180,6.9843,0.2914,,0.7347,,mesure (E ; sigma_y ; eps_D),Chen et al. 2023 https://doi.org/10.3390/polym16010034 tables 1 et 3
+PUA140,Polyuree 140,polyuree ouverte,140,0.88,0.12,,,1100,mesure (E ; plateau); eps_D = 1-1.4 rho/rho_s (derive),Ramirez & Gupta 2018 https://arxiv.org/abs/1810.03705 table 1
+PUA170,Polyuree 170,polyuree ouverte,170,1.17,0.17,,,1100,mesure (E ; plateau); eps_D = 1-1.4 rho/rho_s (derive),Ramirez & Gupta 2018 https://arxiv.org/abs/1810.03705 table 1
+PUA220,Polyuree 220,polyuree ouverte,220,1.66,0.42,,,1100,mesure (E ; plateau); eps_D = 1-1.4 rho/rho_s (derive),Ramirez & Gupta 2018 https://arxiv.org/abs/1810.03705 table 1
+TPU170,TPU 170,TPU,170,0.99,0.18,,,1100,mesure (E ; plateau); eps_D = 1-1.4 rho/rho_s (derive),Ramirez & Gupta 2018 https://arxiv.org/abs/1810.03705 table 1
+EVAR220,EVA 220 (Ramirez),EVA fermee,220,1.20,0.41,,,950,mesure (E ; plateau); eps_D = 1-1.4 rho/rho_s (derive),Ramirez & Gupta 2018 https://arxiv.org/abs/1810.03705 table 1
+PU28O,PU crash pad cellules ouvertes 28 (housse),PU ouverte,28,,CALIBRE,,,1200,calibre: contrainte transmise 1.0e5 Pa a W=3.7e4 J/m3; eps_D derive; rigidite hypothese,Beurienne et al. 2025 https://doi.org/10.46298/mbj.14560
+PU24F,PU crash pad cellules fermees 24 (housse),PU fermee,24,,CALIBRE,,,1200,calibre: contrainte transmise 1.4e5 Pa a W=3.7e4 J/m3; eps_D derive; rigidite hypothese,Beurienne et al. 2025 https://doi.org/10.46298/mbj.14560
+XPE24,Plastazote LD24 (PE reticule),PE fermee,24,,,0.25:53;0.50:117,,915,"fiche technique (contrainte a 25 et 50 pct, ISO 7214) ; eps_D = 1-1.4 rho/rho_s (derive)",Zotefoams PIS-A004 https://www.zotefoams.com/wp-content/uploads/2025/03/PIS-A004-Plastazote-LD24.pdf
+XPE33,Plastazote LD33 (PE reticule),PE fermee,33,,,0.10:51;0.25:69;0.40:102;0.50:137,,915,"fiche technique (contrainte a 25 et 50 pct, ISO 7214) ; eps_D = 1-1.4 rho/rho_s (derive)",Fiche LD33 https://www.foamparts.com/wp-content/uploads/2018/10/ld33.pdf
+XPE45,Plastazote LD45 (PE reticule),PE fermee,45,,,0.25:91;0.50:164,,915,"fiche technique (contrainte a 25 et 50 pct, ISO 7214) ; eps_D = 1-1.4 rho/rho_s (derive)",Zotefoams PIS-A013 https://www.zotefoams.com/wp-content/uploads/2025/03/PIS-A013-Plastazote-LD45.pdf
+XPE60,Plastazote LD60 (PE reticule),PE fermee,60,,,0.25:124;0.50:204,,915,"fiche technique (contrainte a 25 et 50 pct, ISO 7214) ; eps_D = 1-1.4 rho/rho_s (derive)",Zotefoams PIS-A016 https://www.zotefoams.com/wp-content/uploads/2025/03/PIS-A016-Plastazote-LD60.pdf
+EVZ50,Evazote EV50 (EVA),EVA fermee,50,,,0.25:50;0.50:116,,950,"fiche technique (contrainte a 25 et 50 pct, ISO 7214) ; eps_D = 1-1.4 rho/rho_s (derive)",Zotefoams PIS-A037 https://www.zotefoams.com/wp-content/uploads/2025/03/PIS-A037-Evazote-EV50.pdf
