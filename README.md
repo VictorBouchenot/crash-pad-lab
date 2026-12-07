@@ -31,6 +31,7 @@ Plus d est grand, plus la force moyenne baisse. Le pic dépend ensuite de la loi
 - Debout et de faible hauteur, le pad change peu : les jambes absorbent déjà l'énergie.
 - Plus on tombe de haut, plus la posture compte : rouler divise le pic par environ 1,8 sur sol dur à 3 m, et le pad le fait encore baisser.
 - Quand le corps freine mal (dos, assis), le pad apporte le plus. Ces deux cas sont les moins bien sourcés pour le dos et à plat.
+- Dans une enquête sur 245 chutes ayant causé une blessure en bloc (Beurienne et al., 2025), 73 % des réceptions se font sur les pieds, 6 % dos ou ventre contre le pad, 5 % sur les fesses : les postures où le pad compte le plus sont aussi les plus rares.
 - **L'aire de contact a un effet en U** (figure 7) : à 3 m, le pic vaut 20,7 / 17,5 / 12,0 / 11,5 / 14,7 / 23,7 / 24,1 × le poids pour 0,023 / 0,035 / 0,05 / 0,07 / 0,1 / 0,2 / 0,4 m². Petite aire : la mousse est écrasée jusqu'au fond. Grande aire : la force de plateau σ·A devient plus grande que la force que le corps peut absorber, et le pad se comporte comme un sol rigide.
 - **L'ordre des couches** compte seulement si la charge s'étale dans la mousse (angle de 30°, figure 6) : à 3 m, une couche ferme fine dessus donne environ 10,8 contre 16 en dessous.
 - Au dessus de 2 m, le pic est surtout fixé par la course maximale du corps : les résultats y sont très sensibles à ce paramètre.
@@ -63,12 +64,13 @@ Détail ligne par ligne : `data/materials.csv` et `data/postures.csv`.
 | Chute assise : raideur 180,5 kN/m, fraction de masse 0,295, mesures sur mousse | Sran & Robinovitch, Spine 2008. https://pubmed.ncbi.nlm.nih.gov/18670338/ ; Sran et al. https://pmc.ncbi.nlm.nih.gov/articles/PMC3438202/ |
 | Facteur de vitesse du plateau | Nature Communications 2025. https://www.nature.com/articles/s41467-025-60300-8 |
 | Housse et air piégé (non modélisés) | Beurienne et al., Results in Engineering, 2025. https://doi.org/10.1016/j.rineng.2025.107218 |
+| Fréquence des postures de réception (enquête sur 245 blessés) | Beurienne et al., Front. Sports Act. Living 7:1609133, 2025. https://doi.org/10.3389/fspor.2025.1609133 |
 
 ## Hypothèses et limites
 
 - Les pads PU sont **calibrés** sur la contrainte transmise publiée : calibrés, pas validés. Les autres mousses sont des mesures d'échantillons ou de fiches, souvent plus denses que celles d'un pad.
 - Raideur debout calibrée sur 5,9 × le poids à 128 cm (contrôle à 182 cm : 6,8 contre 7,0 avec la formule publiée).
-- Sans source trouvée : posture à plat et sur le dos, aire de contact par posture, course maximale des jambes, butée du corps, angle d'étalement.
+- Sans source trouvée : raideur du corps et aire de contact pour les chutes à plat et sur le dos, course maximale des jambes, butée du corps, angle d'étalement.
 - Modèle 1D, sans housse ni air piégé, un seul impact. Les forces sont des ordres de grandeur, pas des seuils de blessure.
 
 ## Lancer
